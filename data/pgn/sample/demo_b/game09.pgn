@@ -1,0 +1,9 @@
+[Event "Sample demo game"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Demo B"]
+[Black "Demo A"]
+[Result "*"]
+
+1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Be7 5. Nf3 O-O 6. O-O dxc4 7. Qc2 a6 *
