@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Downloaded corpora can be large / re-downloadable: keep the sample, ignore raw dumps
+data/pgn/gukesh/*.zip
+data/pgn/sindarov/*.zip
+data/pgn/**/*.zip
+predictions_log.csv
+snapshots/
+# The small sample model (model/model.json, model/lm.json) IS committed on purpose.
+model/*.pkl
+model/*.pt
+# Full-corpus models are large; rebuild them with build_model.py (seconds)
+# or gunzip the *_full.json.gz copies if they were distributed with a zip.
+model/*_full.json.gz
+data/twic_raw/
+model/model.json

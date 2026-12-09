@@ -1,0 +1,7 @@
+# Optional extras - nothing in the core project needs these.
+# PyTorch for the tiny GPT-style SAN transformer (train_transformer.py).
+# CPU wheel index keeps the install small on a Mac/laptop:
+#   pip install -r requirements-optional.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+# Optional alternative ML estimator for train_ml.py --model xgb:
+# xgboost>=2.0
